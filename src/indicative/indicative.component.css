@@ -1,0 +1,4 @@
+.standard-form { display: flex; flex-direction: column; gap: 15px; max-width: 400px; }
+.form-field { display: flex; flex-direction: column; }
+input.ng-invalid.ng-touched { border: 1px solid red; }
+.error { color: red; font-size: 12px; margin-top: 4px; }

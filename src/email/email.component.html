@@ -1,0 +1,33 @@
+<form [formGroup]="reactForm" (ngSubmit)="onSave()">
+  <input type="text" formControlName="idCode" placeholder="ID (e.g. 1234-AB)">
+  
+  <input type="email" formControlName="email" placeholder="Email">
+  
+  <input type="tel" formControlName="phone" placeholder="Phone (10 digits)">
+  
+  <input type="date" formControlName="birthDate">
+  
+  <input type="range" formControlName="volume">
+  
+  <input type="color" formControlName="themeColor">
+
+  <div class="radio-group">
+    <input type="radio" formControlName="priority" value="high"> High
+    <input type="radio" formControlName="priority" value="low"> Low
+  </div>
+
+  <div class="check-group">
+    <input type="checkbox" formControlName="active"> Active Account
+  </div>
+
+  <select formControlName="category">
+    <option value="work">Work</option>
+    <option value="personal">Personal</option>
+  </select>
+
+  <textarea formControlName="comments" placeholder="Additional notes..."></textarea>
+  
+  <input type="file" formControlName="profilePic">
+
+  <button type="submit" [disabled]="!reactForm.valid">Submit Reactive Form</button>
+</form>

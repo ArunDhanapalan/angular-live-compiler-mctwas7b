@@ -1,0 +1,12 @@
+<section>
+  <div class="moduleAnnouncer">{{ moduleName }}</div>
+  <div class="navigator">
+    <a 
+      class="sidelinks" 
+      *ngFor="let option of options" 
+      [routerLink]="[parentPath, option.link]" 
+      routerLinkActive="active-link">
+      {{ option.title }}
+    </a>
+  </div>
+</section>

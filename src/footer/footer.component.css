@@ -1,0 +1,21 @@
+footer {
+  display: flex;
+  height: 60px;
+  width: calc(100vw - 300px);
+  padding-right: 25px;
+  overflow: hidden;
+  background-color: #fff;
+  flex-direction: row;
+  align-items: center;
+  justify-content: end;
+  gap: 8px;
+}
+button {
+  height: 36px;
+  background-color: #4c6ef5;
+  color: #fff;
+  padding: 0 16px;
+  border: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}

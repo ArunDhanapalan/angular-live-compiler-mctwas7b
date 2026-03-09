@@ -1,0 +1,5 @@
+<footer>
+  <button *ngFor="let btn of btns" (click)="btnClick.emit(btn)">{{btn}}</button>
+</footer>
+
+<app-dialog *ngIf="showDialog" (close)="toggleDialog()"></app-dialog>

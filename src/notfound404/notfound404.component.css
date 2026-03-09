@@ -1,0 +1,13 @@
+button{
+  background-color: #4c6ef5;
+  color: #fff;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 6px;
+  border: 1px solid #dcdfe6;
+  cursor: pointer;
+}
+article{
+  padding: 24px;
+  height: calc(100vh - 60px);
+}

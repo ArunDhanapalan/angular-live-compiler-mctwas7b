@@ -1,0 +1,9 @@
+<div class="header-main">
+  <div [routerLink]="''" class="title">Facets<span>®</span></div>
+  <nav>
+    <a class="link" *ngFor="let link of links" 
+    [routerLink] = "link.href">{{
+      link.title
+    }}</a>
+  </nav>
+</div>

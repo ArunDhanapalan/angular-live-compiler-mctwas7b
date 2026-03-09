@@ -1,0 +1,12 @@
+<main>
+  <app-header></app-header>
+  <article>
+    <app-sidebar *ngIf="currentModule" [moduleName]="currentModule" [options]="currentOptions" [parentPath]="currentPath"></app-sidebar>
+    <router-outlet (activate)="onRouteActivate($event)"></router-outlet>
+  </article>
+  <app-footer [btns]="currentBtns" (btnClick)="handleFooterClick($event)"></app-footer>
+</main>
+
+<app-dialog *ngIf="displayDialog" (close)="displayDialog = false">
+  <pre>{{ formData | json }}</pre>
+</app-dialog>
